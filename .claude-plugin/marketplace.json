@@ -46,6 +46,18 @@
         "e2e"
       ],
       "source": "./test-migration"
+    },
+    {
+      "name": "mac-cleanup",
+      "source": "./mac-cleanup",
+      "description": "Find and safely reclaim disk space on this Mac — Time Machine local snapshots, Xcode DerivedData, simulators and runtimes, leftover build folders in /tmp, and developer caches. Scans read-only, then deletes only what you confirm.",
+      "category": "productivity",
+      "tags": [
+        "macos",
+        "disk",
+        "cleanup",
+        "xcode"
+      ]
     }
   ]
 }
